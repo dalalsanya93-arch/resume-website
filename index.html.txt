@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name - Resume Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 5px;
+    }
+    .timeline {
+      border-left: 3px solid #2c3e50;
+      padding-left: 20px;
+      margin-top: 20px;
+    }
+    .timeline div {
+      margin-bottom: 20px;
+    }
+    .timeline h3 {
+      margin: 0;
+      color: #34495e;
+    }
+    .timeline p {
+      margin: 4px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="your-photo.jpg" alt="Your Photo"/>
+  <h1>Your Name</h1>
+  <p>Lead Compliance Investigator | Certified Fraud Examiner | Mumbai, India</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Hello! I am a compliance and investigations professional with experience in bribery, corruption, fraud risk management, and corporate governance. 
+  I enjoy solving complex problems, ensuring ethical business practices, and mentoring teams. Outside of work, I love swimming, trekking, skating, and yoga.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="timeline">
+    <div>
+      <h3>Master of Business Law - University of Sydney</h3>
+      <p>2019 - 2020</p>
+    </div>
+    <div>
+      <h3>Bachelor of Legal Science & Law - Government Law College</h3>
+      <p>2011 - 2016</p>
+    </div>
+    <div>
+      <h3>Company Secretary (Professional Level)</h3>
+      <p>2025 (ongoing)</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Work Experience</h2>
+  <div class="timeline">
+    <div>
+      <h3>Lead Compliance Investigator - GE Vernova</h3>
+      <p>Dec 2023 – Present</p>
+      <p>Leading global investigations into bribery, corruption, and fraud risks; collaborating with HR and Legal on high-profile cases.</p>
+    </div>
+    <div>
+      <h3>Compliance Monitoring Specialist - SAP India</h3>
+      <p>Sep 2021 – Nov 2023</p>
+      <p>Conducted compliance monitoring, delivered trainings, and mitigated fraud and corruption risks across operations.</p>
+    </div>
+    <div>
+      <h3>Senior Executive - Godrej Properties</h3>
+      <p>Aug 2020 – Aug 2021</p>
+      <p>Managed compliance audits, monitoring, and awareness programs for governance risks.</p>
+    </div>
+    <div>
+      <h3>Consultant - KPMG India</h3>
+      <p>Jun 2016 – Sep 2018</p>
+      <p>Investigated white-collar crimes, performed compliance audits, and supported clients with risk assessments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>Blog</h2>
+  <p>Welcome to my blog! Here I share thoughts on compliance, investigations, fraud prevention, and professional growth.</p>
+  <ul>
+    <li><a href="#">Post 1 - Coming soon...</a></li>
+    <li><a href="#">Post 2 - Coming soon...</a></li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2025 Your Name | Made with ❤️ on Netlify</p>
+</footer>
+
+</body>
+</html>
